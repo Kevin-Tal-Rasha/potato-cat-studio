@@ -8,6 +8,8 @@ GitHub Pages 从 `main` 分支根目录发布。
 - RoveBox 产品介绍：https://kevin-tal-rasha.github.io/potato-cat-studio/rovebox/
 - 轻卷支持：https://kevin-tal-rasha.github.io/potato-cat-studio/scrolloom/
 - 轻卷隐私政策：https://kevin-tal-rasha.github.io/potato-cat-studio/scrolloom/privacy.html
+- 谱间支持：https://kevin-tal-rasha.github.io/potato-cat-studio/tunepage/
+- 谱间隐私政策：https://kevin-tal-rasha.github.io/potato-cat-studio/tunepage/privacy.html
 
 后续软件分别使用独立目录，并在根目录首页添加入口；隐私政策应按各软件实际功能分别维护。公共样式位于 `style.css`，联系邮箱为 sweet-potato-cat@hotmail.com。此仓库只存放公开网站资源。
 
