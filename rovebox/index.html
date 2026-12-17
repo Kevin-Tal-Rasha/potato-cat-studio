@@ -3,31 +3,91 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RoveBox — 原生 Mac 文件管理器 / Native File Manager for Mac</title>
-<meta name="description" content="RoveBox 是一款为 Mac 打造的原生文件管理器：双栏、多页签、分组收藏、内置预览与编辑、ZIP 直接浏览与粘贴写入、临时文件柜与批量重命名。支持 macOS 14+，12 国语言，Apple 芯片与 Intel 通用。">
+<meta name="description" content="RoveBox 是一款为 Mac 打造的原生文件管理器：双栏、多页签、分组收藏、内置预览与编辑、ZIP 直接浏览与粘贴写入、临时文件柜与批量重命名。支持 macOS 14+，19 国语言，Apple 芯片与 Intel 通用。">
 <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="style.css">
 </head>
 <body><main>
 <nav aria-label="页面导航 / Page navigation"><a href="../">← 地瓜猫工作室 / Studio</a><div><a href="#support">技术支持 / Support</a> · <a href="privacy.html">隐私政策 / Privacy</a></div></nav>
-<header class="hero">
+<nav aria-label="语言 / Languages" class="small" style="margin-top:12px">
+  <a href="#chinese" lang="zh-Hans">简体中文</a>
+  <a href="#zh-hant" lang="zh-Hant">繁體中文</a>
+  <a href="#english" lang="en">English</a>
+  <a href="#ja" lang="ja">日本語</a>
+  <a href="#ko" lang="ko">한국어</a>
+  <a href="#fr-ca" lang="fr-CA">Français</a>
+  <a href="#es" lang="es">Español</a>
+  <a href="#pt-br" lang="pt-BR">Português (Brasil)</a>
+</nav>
+<header id="chinese" class="hero">
 <p class="eyebrow">ROVEBOX · MADE FOR MAC</p>
 <h1>文件井井有条，<br>工作从容一点。</h1>
-<p class="english" lang="en">A calmer way to manage files on Mac.</p>
+<p id="english" class="english" lang="en">A calmer way to manage files on Mac.</p>
 <p class="intro">把常用目录放在手边，在双栏之间整理文件，点一下就能阅读、编辑或直接写入 ZIP。<br>RoveBox 用熟悉的原生 Mac 交互，连接浏览、预览与整理。</p>
 <p class="note" lang="en">Keep folders close, organize across dual panes, preview and edit inline, and paste files straight into ZIP archives—all in a fast, native Mac app.</p>
-<p class="compat">macOS 14+ · Apple 芯片与 Intel 通用 / Apple silicon &amp; Intel Universal · 12 国语言 / 12 Languages</p>
+<p class="compat">macOS 14+ · Apple 芯片与 Intel 通用 / Apple silicon &amp; Intel Universal · 19 国语言 / 19 Languages</p>
 <a class="button" href="https://apps.apple.com/app/id6837973395" rel="noopener">在 Mac App Store 下载 / Download on the Mac App Store</a>
 </header>
 <figure class="wide"><img src="images/dual-pane.png" alt="RoveBox 浅色界面展示双栏文件浏览、多页签与内置 Markdown 预览 / RoveBox dual-pane browser with tabs and Markdown preview" width="1600" fetchpriority="high"><figcaption>两个目录，同一个工作空间。 / Two folders. One workspace.</figcaption></figure>
-<section class="feature"><p class="eyebrow">01 / BROWSE &amp; WORKSPACES</p><h2>少切窗口，多一点专注。<span lang="en">More focus. Fewer windows.</span></h2><p>用多页签保留不同项目，用双栏并排浏览来源与目标。提供列表、分栏、图标与画廊四种原生视图，把常用页签组合保存为工作区，随时回到手头任务。</p><p class="note" lang="en">Keep projects in separate tabs and place source and destination side by side. Choose list, column, icon, or gallery views, and save tab layouts as reusable workspaces.</p></section>
+<section class="feature"><p class="eyebrow">01 / BROWSE &amp; WORKSPACES</p><h2>少切窗口，多一点专注。<span lang="en">More focus. Fewer windows.</span></h2><p>用多页签保留不同项目，用双栏并排浏览来源与目标。提供列表、分栏、图标与画廊四种原生视图，支持自定义新建页签主页，并把常用页签组合保存为工作区，随时回到手头任务。</p><p class="note" lang="en">Keep projects in separate tabs and place source and destination side by side. Choose list, column, icon, or gallery views, customize your new-tab home page, and save tab layouts as reusable workspaces.</p></section>
 <section class="feature"><p class="eyebrow">02 / FAVORITES</p><h2>常用位置，随手就到。<span lang="en">Your favorites, close at hand.</span></h2><p>把文件和文件夹固定到「我的收藏」，按项目分组并搭配自定义颜色、图片或 Emoji 图标。侧栏与分组面板共用同一份收藏；整理快捷引用不会移动磁盘上的原文件。</p><p class="note" lang="en">Group favorite files and folders by project with colors, images, or emoji. The sidebar and grouped panel share the same favorites while leaving original files untouched.</p><figure><img src="images/favorites.png" loading="lazy" alt="深色外观下我的收藏的分组面板与快捷引用 / Grouped Favorites panel in dark appearance"><figcaption>让每个项目都有清晰入口。 / A place for every project.</figcaption></figure></section>
-<section class="feature"><p class="eyebrow">03 / PREVIEW &amp; DIRECT ZIP</p><h2>不离窗口，阅读、编辑与写入 ZIP。<span lang="en">Preview, edit, and update ZIPs directly.</span></h2><p>内置阅读 Markdown、代码、网页、CSV／TSV 及系统 Quick Look 支持的图片、PDF 与音视频，需要时手动切换文本与 Markdown 排版编辑。ZIP 与嵌套压缩包可像文件夹一样逐层浏览、自动识别文件名编码，还能无需解压直接粘贴文件进压缩包。</p><p class="note" lang="en">Preview Markdown, code, web pages, CSV/TSV, images, and PDFs inline—and switch to editing when needed. Browse ZIP and nested archives like folders, detect legacy encodings automatically, and paste files straight into archives without unpacking.</p><figure><img src="images/preview-dark.png" loading="lazy" alt="深色外观下直接浏览嵌套 ZIP 压缩包并实时预览包内 Markdown 文件 / Browsing inside a ZIP archive with live Markdown preview in dark mode"><figcaption>像普通文件夹一样轻松处理压缩包。 / Work inside ZIP archives like regular folders.</figcaption></figure></section>
+<section class="feature"><p class="eyebrow">03 / PREVIEW &amp; DIRECT ZIP</p><h2>不离窗口，阅读、编辑与写入 ZIP。<span lang="en">Preview, edit, and update ZIPs directly.</span></h2><p>内置阅读 Markdown、代码、网页、CSV／TSV 及系统 Quick Look 支持的图片、PDF 与音视频，支持一键放大浮层预览与手动切换文本/Markdown 排版编辑。ZIP 与嵌套压缩包可像文件夹一样逐层浏览、自动识别文件名编码，还能无需解压直接粘贴文件进压缩包。</p><p class="note" lang="en">Preview Markdown, code, web pages, CSV/TSV, images, and PDFs inline—expand into a focused reading overlay or switch to editing when needed. Browse ZIP and nested archives like folders, detect legacy encodings automatically, and paste files straight into archives without unpacking.</p><figure><img src="images/preview-dark.png" loading="lazy" alt="深色外观下直接浏览嵌套 ZIP 压缩包并实时预览包内 Markdown 文件 / Browsing inside a ZIP archive with live Markdown preview in dark mode"><figcaption>像普通文件夹一样轻松处理压缩包。 / Work inside ZIP archives like regular folders.</figcaption></figure></section>
 <section class="feature"><p class="eyebrow">04 / TEMPORARY CABINETS</p><h2>手头资料，随手收拢。<span lang="en">Gather files for the task at hand.</span></h2><p>在浏览窗口旁用「临时文件柜」归集分散在不同目录的快捷引用与工作副本，随时打包成可拖出的实体目录交给其他应用或 AI 工具处理。</p><p class="note" lang="en">Collect scattered shortcuts and working copies in Temporary Cabinets beside your browser, then drag them out together for delivery or AI workflows.</p><figure><img src="images/cabinet-light.png" loading="lazy" alt="浅色外观下的临时文件柜侧栏与项目资料归集 / Temporary File Cabinet panel in light mode"><figcaption>跨目录整理资料，一气呵成。 / Stage files from anywhere in one place.</figcaption></figure></section>
 <section class="feature"><p class="eyebrow">05 / ORGANIZE &amp; PRIVACY</p><h2>整理一批，也尊重每一份数据。<span lang="en">Thoughtful organization. Private by design.</span></h2><div class="cards">
 <article><h3>批量重命名 / Batch rename</h3><p>查找替换、大小写、编号与前后缀，并排预览原名与新名，确认后一次应用并支持撤销。</p><p class="note" lang="en">Replace text, change case, number files, or add prefixes and suffixes. Preview every rename side by side with full undo.</p></article>
 <article><h3>智能整理 / Smart organize</h3><p>结合文件名、类型与本机移动习惯提出整理建议，完全在本地运行，由你核对后再执行。</p><p class="note" lang="en">Review on-device suggestions based on names, types, and local move history. Nothing moves without your approval.</p></article>
 <article><h3>云盘与文件任务 / Cloud &amp; file tasks</h3><p>被动浏览不自动下载云文件；点击云朵图标按需下载并实时展示圆形进度，传输任务支持暂停、继续、冲突处理与撤销。</p><p class="note" lang="en">Passive browsing never forces cloud downloads. Click any cloud badge to download on demand with live circular progress, and track transfers with pause, resume, and undo.</p></article>
-<article><h3>12 国语言与纯粹买断 / 12 languages &amp; no subscription</h3><p>原生支持简繁中文、英、日、韩、德、法、西、葡、意、俄、荷 12 种语言与零数据收集。提供 21 天完整免费试用，试用后可一次性购买永久解锁，无订阅。</p><p class="note" lang="en">Localized in 12 languages with zero data collection. Enjoy a free 21-day full trial followed by a one-time purchase—no subscriptions or recurring fees.</p></article>
+<article><h3>19 国语言与纯粹买断 / 19 languages &amp; no subscription</h3><p>原生支持简繁中文、英、日、韩、法、加拿大法语、西、葡、德、意、俄、荷、土耳其、泰、越、印尼、马来与印地语共 19 种语言与零数据收集。提供 21 天完整免费试用，试用后可一次性购买永久解锁，无订阅。</p><p class="note" lang="en">Localized in 19 languages—including English, Simplified &amp; Traditional Chinese, Japanese, Korean, French, Canadian French, Spanish, Brazilian Portuguese, German, Italian, Russian, Dutch, Turkish, Thai, Vietnamese, Indonesian, Malay, and Hindi—with zero data collection. Enjoy a free 21-day full trial followed by a one-time purchase, with no subscriptions or recurring fees.</p></article>
 </div></section>
-<section id="support" class="get"><p class="eyebrow">GET ROVEBOX &amp; SUPPORT</p><h2>在 Mac App Store 获取与技术支持。<span lang="en">Download &amp; Technical Support.</span></h2><p>RoveBox 已上架 Mac App Store，支持 21 天免费试用与一次性购买完整版。使用中遇到任何问题、需要协助或有功能建议，欢迎随时发邮件联系我们。</p><p class="note" lang="en">RoveBox is available on the Mac App Store with a free 21-day trial and one-time purchase. For technical support, bug reports, or feature suggestions, please reach out by email.</p><p><a class="button" href="https://apps.apple.com/app/id6837973395" rel="noopener">前往 Mac App Store / View on Mac App Store</a></p><p class="note small">技术支持邮箱 / Support Email：<a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a> · <a href="privacy.html">隐私政策 / Privacy Policy</a><br>反馈问题时欢迎附上 macOS 版本、RoveBox 版本号与复现步骤，我们会尽快回复。<br><span lang="en">When reporting an issue, please include your macOS version, RoveBox version, and steps to reproduce.</span></p></section>
+<section id="support" class="get"><p class="eyebrow">GET ROVEBOX &amp; SUPPORT</p><h2>在 Mac App Store 获取与技术支持。<span lang="en">Download &amp; Technical Support.</span></h2><p>RoveBox 已上架 Mac App Store，支持 21 天免费试用与一次性购买完整版。换机或重装后，在购买界面点击「我已购买」即可恢复已购完整版，不会重复收费。使用中遇到任何问题、需要协助或有功能建议，欢迎随时发邮件联系我们。</p><p class="note" lang="en">RoveBox is available on the Mac App Store with a free 21-day trial and one-time purchase. On a new Mac or after reinstalling, choose “Already purchased?” on the purchase screen to restore your full version at no extra cost. For technical support, bug reports, or feature suggestions, please reach out by email.</p><p><a class="button" href="https://apps.apple.com/app/id6837973395" rel="noopener">前往 Mac App Store / View on Mac App Store</a></p><p class="note small">技术支持邮箱 / Support Email：<a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a> · <a href="privacy.html#chinese">隐私政策</a> / <a href="privacy.html#english">Privacy Policy</a><br>反馈问题时欢迎附上 macOS 版本、RoveBox 版本号与复现步骤，我们会尽快回复。<br><span lang="en">When reporting an issue, please include your macOS version, RoveBox version, and steps to reproduce.</span></p></section>
+
+<section id="zh-hant" class="feature" lang="zh-Hant">
+  <p class="eyebrow">繁體中文 · 支援與常見問題</p>
+  <h2>RoveBox 技術支援</h2>
+  <p>RoveBox 是專為 Mac（macOS 14 以上，Apple 晶片與 Intel 通用）打造的原生檔案管理員，支援雙欄瀏覽、多頁籤與自訂新頁籤首頁、分組收藏、內建預覽與放大檢視、ZIP 直接瀏覽與貼上寫入、臨時檔案櫃、批次重新命名與本機智慧整理，並原生支援 19 種語言。</p>
+  <p>提供 21 天完整免費試用，試用後可一次性購買永久解鎖目前完整版，無須訂閱也不會自動續訂。更換裝置或重新安裝後，使用同一組 Apple 帳號並在購買頁面點選「我已購買」即可回復完整版，不會重複收費。所有檔案、收藏與設定均保存於本機，絕不上傳開發者伺服器。</p>
+  <p>如需協助或回報問題，請寄信至 <a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a>（建議附上 macOS 版本、RoveBox 版本與重現步驟）。· <a href="privacy.html#zh-hant">隱私權政策</a></p>
+</section>
+
+<section id="ja" class="feature" lang="ja">
+  <p class="eyebrow">日本語 · サポート</p>
+  <h2>RoveBox サポートとよくある質問</h2>
+  <p>RoveBox は macOS 14 以降（Apple シリコン・Intel 両対応）向けのネイティブファイルマネージャーです。デュアルペイン、マルチタブとカスタムホームページ、グループ化できるお気に入り、インラインプレビューと拡大表示・編集、ZIP アーカイブの直接閲覧と貼り付け書き込み、一時ファイルキャビネット、一括リネーム、オンデバイスでのスマート整理を備え、19 言語に対応しています。</p>
+  <p>21 日間の無料トライアル後、買い切り（サブスクリプション・自動更新なし）で現在のフルバージョンを永久にロック解除できます。機種変更や再インストール時は、同じ Apple Account でサインインし、購入画面の「購入済みの場合」から追加料金なしで復元できます。ファイルや設定はすべて Mac 本体に保存され、開発者サーバーへ送信されることはありません。</p>
+  <p>お問い合わせや不具合報告は <a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a> までご連絡ください（macOS バージョン、RoveBox バージョン、再現手順を添えていただくとスムーズです）。· <a href="privacy.html#ja">プライバシーポリシー</a></p>
+</section>
+
+<section id="ko" class="feature" lang="ko">
+  <p class="eyebrow">한국어 · 지원</p>
+  <h2>RoveBox 지원 및 안내</h2>
+  <p>RoveBox는 macOS 14 이상(Apple Silicon 및 Intel 범용)을 위한 네이티브 파일 관리자입니다. 듀얼 창, 멀티 탭 및 새 탭 홈 설정, 그룹 즐겨찾기, 인라인 미리보기·확대 보기·편집, ZIP 압축 파일 직접 탐색 및 붙여넣기, 임시 파일 캐비닛, 일괄 이름 바꾸기, 온디바이스 스마트 정리를 지원하며 19개 언어를 제공합니다.</p>
+  <p>21일 무료 체험 후 구독이나 자동 갱신 없는 일회성 구매로 현재 정식 버전을 영구 잠금 해제할 수 있습니다. 기기를 교체하거나 재설치한 경우 동일한 Apple 계정으로 로그인한 뒤 구매 화면에서 ‘이미 구매하셨나요?’를 눌러 추가 비용 없이 복원할 수 있습니다. 모든 파일과 설정은 Mac에만 저장됩니다.</p>
+  <p>문의나 버그 제보는 <a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a>으로 보내주세요(macOS 버전, RoveBox 버전, 재현 단계 포함). · <a href="privacy.html#ko">개인정보 처리방침</a></p>
+</section>
+
+<section id="fr-ca" class="feature" lang="fr-CA">
+  <span id="fr"></span>
+  <p class="eyebrow">FRANÇAIS · SOUTIEN</p>
+  <h2>Soutien technique RoveBox</h2>
+  <p>RoveBox est un gestionnaire de fichiers natif pour Mac (macOS 14 ou ultérieur, puce Apple et Intel) offrant la navigation à double volet, les onglets multiples avec page d’accueil personnalisable, les favoris regroupés, l’aperçu et l’édition intégrés avec vue agrandie, la navigation et le collage directs dans les archives ZIP, les classeurs temporaires, le renommage par lot et l’organisation intelligente sur l’appareil, en 19 langues.</p>
+  <p>Profitez d’un essai gratuit complet de 21 jours suivi d’un achat unique pour débloquer définitivement la version complète actuelle, sans abonnement ni renouvellement automatique. Lors d’un changement de Mac ou d’une réinstallation, cliquez sur « Déjà acheté? » dans l’écran d’achat avec le même compte Apple pour restaurer votre licence sans frais supplémentaires. Vos fichiers et réglages demeurent sur votre Mac.</p>
+  <p>Pour obtenir de l’aide ou signaler un problème, écrivez à <a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a> en indiquant votre version de macOS, votre version de RoveBox et les étapes de reproduction. · <a href="privacy.html#fr-ca">Politique de confidentialité</a></p>
+</section>
+
+<section id="es" class="feature" lang="es">
+  <p class="eyebrow">ESPAÑOL · SOPORTE</p>
+  <h2>Soporte técnico de RoveBox</h2>
+  <p>RoveBox es un gestor de archivos nativo para Mac (macOS 14 o posterior, Apple Silicon e Intel) con doble panel, múltiples pestañas con página de inicio personalizable, favoritos agrupados, vista previa ampliable y edición integrada, navegación y pegado directo dentro de archivos ZIP, gabinetes temporales, cambio de nombre por lotes y organización inteligente local, disponible en 19 idiomas.</p>
+  <p>Incluye una prueba gratuita completa de 21 días seguida de una compra única para desbloquear de forma permanente la versión completa actual, sin suscripciones ni renovaciones automáticas. Si cambias de Mac o reinstalas la app, selecciona «¿Ya la compraste?» en la pantalla de compra con la misma cuenta de Apple para restaurar tu compra sin cargos adicionales. Todos tus archivos y ajustes permanecen en tu Mac.</p>
+  <p>Para soporte o sugerencias, escribe a <a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a> indicando tu versión de macOS, versión de RoveBox y pasos para reproducir el problema. · <a href="privacy.html#es">Política de privacidad</a></p>
+</section>
+
+<section id="pt-br" class="feature" lang="pt-BR">
+  <p class="eyebrow">PORTUGUÊS (BRASIL) · SUPORTE</p>
+  <h2>Suporte do RoveBox</h2>
+  <p>O RoveBox é um gerenciador de arquivos nativo para Mac (macOS 14 ou posterior, Apple Silicon e Intel) com painel duplo, múltiplas abas com página inicial personalizável, favoritos agrupados, visualização ampliada e edição integradas, navegação e colagem direta em arquivos ZIP, arquivos temporários em gabinetes, renomeação em lote e organização inteligente no dispositivo, localizado em 19 idiomas.</p>
+  <p>Oferece uma avaliação gratuita completa de 21 dias seguida de compra única para desbloquear permanentemente a versão completa atual, sem assinatura nem renovação automática. Ao trocar de Mac ou reinstalar, clique em “Já comprou?” na tela de compra com a mesma Conta Apple para restaurar sem custo adicional. Seus arquivos e ajustes ficam sempre no seu Mac.</p>
+  <p>Para ajuda ou relatos de erro, envie um e-mail para <a href="mailto:sweet-potato-cat@hotmail.com?subject=RoveBox%20Support">sweet-potato-cat@hotmail.com</a> informando a versão do macOS, a versão do RoveBox e os passos para reproduzir. · <a href="privacy.html#pt-br">Política de Privacidade</a></p>
+</section>
+
 <footer>地瓜猫工作室 · Potato Cat Studio<br><a href="mailto:sweet-potato-cat@hotmail.com">sweet-potato-cat@hotmail.com</a><p class="small note">页面截图均为 RoveBox 真实界面，支持浅色与深色外观。<br><span lang="en">All screenshots show real RoveBox interfaces in Light and Dark appearances.</span></p></footer>
 </main></body></html>
